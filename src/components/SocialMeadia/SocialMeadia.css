@@ -29,10 +29,11 @@
 .whatsapp:hover{
     color: #075E54;
 }
-.email{
+.email,.tryhackme{
     color:#D44638;
 }
-.email:hover{
+.email:hover,
+.tryhackme:hover {
     color: #B3201E;
 }
 

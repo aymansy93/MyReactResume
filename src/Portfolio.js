@@ -48,16 +48,34 @@ const NavItemData = [
 ];
 // //////////////////////////////////////////////
 //SocialMedia
-const SocialMeadiaData ={
-   facebook: "https://www.facebook.com/aymen.kn.7/",
-   github:"https://github.com/aymansy93",
-   whatsapp:"https://wa.me/905531781745?text=Hello",
-   email:"mailto:info@aymankanawi.info",
-   tryhackme:'https://tryhackme.com/p/aymankan',
-   linkedin:'https://www.linkedin.com/in/ayman-kanawi/',
-   // other icon supported  Instagram, Twitter AND many other!
-  // To customize icons and social links,  src/components/SocialMedia
-};
+const SocialMeadiaData = [
+   {
+      name:"facebook",
+      url: "https://www.facebook.com/aymen.kn.7",
+   },
+   {
+      name:"github",
+      url: "https://github.com/aymansy93",
+   },
+   {
+      name:"whatsapp",
+      url: "https://wa.me/905531781745?text=Hello",
+   },
+   {
+      name:"email",
+      url: "mailto:info@aymankanawi.info",
+   },
+   {
+      name:"tryhackme",
+      url: "https://tryhackme.com/p/aymankan",
+   },
+   {
+      name:"linkedin",
+      url: "https://www.linkedin.com/in/ayman-kanawi",
+   },
+    // other icon supported  Instagram, Twitter AND many other!
+    // To customize icons and social links,  src/components/SocialMedia
+];
 // //////////////////////////////////////////////
 const TextAnimated = [
    'Experienced Back-End Web Developer',
@@ -78,10 +96,10 @@ const greeting={
          name:"View My Work",
         
       },
-      {
-         url:"https://drive.google.com/file/d/1t3pzvuoxVbK8XngstmrypM8-Kv025hTo/view?usp=sharing",
-         name:"SEE ME RESUME",
-      }
+      // {
+      //    url:"https://drive.google.com/file/d/1t3pzvuoxVbK8XngstmrypM8-Kv025hTo/view?usp=sharing",
+      //    name:"SEE ME RESUME",
+      // }
    ],
 }
 // //////////////////////////////////////////////
@@ -177,7 +195,7 @@ const Proficiency={
       },
       {
          Stack: "Penetration Testing", //Insert stack or technology you have experience in
-         progressPercentage: "90%" //Insert relative proficiency in percentage
+         progressPercentage: "70%" //Insert relative proficiency in percentage
       },
    ]
 }
@@ -189,7 +207,7 @@ const EducationData = {
    edu: [
       {
          name: "Self Education in Cyber Security",
-         date:"2019 to Present",
+         date:"2022 to Present",
          img :hacker,
       },
       {

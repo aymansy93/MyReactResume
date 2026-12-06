@@ -1,9 +1,20 @@
-import React from 'react'
+import React, { useState } from 'react';
 import './ContactMe.css'
 import {ContactMeData ,isHireable } from '../../Portfolio'
 import { Bubbles, SocialMeadia } from '../../components'
+import ContactModal from '../../components/ContactForm/ContactModal'
+import { Button } from 'react-bootstrap';
+
+
 
 const ContactMe = () => {
+
+    const [showModal, setShowModal] = useState(false);
+
+    const handleOpen = () => setShowModal(true);
+    const handleClose = () => setShowModal(false);
+
+
   return (
     <section className="main" id='contact'>
       <Bubbles/>
@@ -22,10 +33,15 @@ const ContactMe = () => {
                 <p className="mb-5">Available for freelance work:
                 <span className='hireable'>{isHireable ? ' Yes' : ' NO'}</span>
                 </p>
+                <Button className="button-contact" variant="primary" onClick={handleOpen}>
+                    Send message
+                </Button>
+
                 <p className="mb-5 font-weight-bold text-danger">{ContactMeData.msg}</p>
             </div>
             </div>
         </div>
+        <ContactModal showModal={showModal} handleClose={handleClose}/>
     </section>
   )
 }

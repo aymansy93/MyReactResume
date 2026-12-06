@@ -1,0 +1,16 @@
+services:
+  app:
+    container_name: aymankanawi-frontend
+    build: .
+    networks: [web]
+    restart: unless-stopped
+    labels:
+      - traefik.enable=true
+      - traefik.http.routers.aymankanawi.rule=Host(`aymankanawi.info`) || Host(`www.aymankanawi.info`)
+      - traefik.http.routers.aymankanawi.entrypoints=websecure
+      - traefik.http.routers.aymankanawi.tls.certresolver=le
+      - traefik.http.services.aymankanawi.loadbalancer.server.port=80
+
+networks:
+  web:
+    external: true

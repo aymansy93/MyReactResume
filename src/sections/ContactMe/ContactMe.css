@@ -27,6 +27,9 @@ p.font-weight-bold{
     position: relative;
     margin-top: -50px;
 }
+.button-contact{
+    position: relative;
+}
 @media(max-width : 768px){
     #contact{
         position: relative;

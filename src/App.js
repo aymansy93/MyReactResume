@@ -10,7 +10,7 @@ function App() {
               <SplashScreen />
               <Skills />
               <Services />
-              <SkillProgress />
+              {/* <SkillProgress /> */}
               <Education />
               <Products />
               <ProjectsOnline/>

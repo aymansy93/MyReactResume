@@ -16,6 +16,12 @@
     line-height: 1.5;
     max-height: 20px;
 }
+.project .card {
+    height: 350px;
+}
+.project .img-continer{
+    height: inherit;
+}
 .card .card-text{
     margin: 2rem 0px;
 }

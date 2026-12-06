@@ -6,3 +6,4 @@ export {default as ButtonSplashScreen} from './ButtonSplashScreen/ButtonSplashSc
 export {default as EducationSection} from './EducationSection/EducationSection'
 export {default as Project} from './Project/Project'
 export {default as Bubbles} from './bubbles/Bubbles'
+export {default as ContactModal} from './ContactForm/ContactModal'
