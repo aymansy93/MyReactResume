@@ -39,7 +39,7 @@ const Projects = () => {
         <section className="main bg-dark" id="onpensource">
     <div className="container">
         <h2 className="title mb-4">Projects Open Source</h2>
-        <div className="row">
+        <div className="row justify-content-center">
             {
                 OpenSource.map((element,i)=>(
                     <Project

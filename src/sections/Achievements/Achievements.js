@@ -9,7 +9,7 @@ const Achievements = () => {
     <section className="main achievements-section" id='Achievements'>
         <div className="container">
             <h2 className='title'>Professional Experience &amp; Achievements</h2>
-            <div className="row">
+            <div className="row justify-content-center">
                 {
                     AchievementsData.Achievement.map((element,i)=>(
                         <div key={i} className="col-lg-6 m-m1 my-4 ">

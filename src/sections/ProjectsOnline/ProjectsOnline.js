@@ -26,7 +26,7 @@ const ProjectsOnline = () => {
     <section className="main bg-dark" id="projects">
     <div className="container">
         <h2 className="title mb-4">Projects online</h2>
-        <div className="row">
+        <div className="row justify-content-center">
             {
                 onlineProject.map((element,i)=>(
                     <Project
