@@ -1,6 +1,6 @@
 #onpensource {
-    background-color: #171C28;
-    padding: 80px 0;
+    background-color: var(--color-bg-tint);
+    padding: var(--section-spacing) 0;
 }
 
 #onpensource h2 {

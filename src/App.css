@@ -7,11 +7,14 @@
   --color-red : #ff0505;
   --color-yellow:#fdf910;
   --border-main :  15px;
+  --section-spacing: 80px;
+  --color-bg: #171C28;
+  --color-bg-tint: #1b212f;
 
 }
 body{
     margin: 0;
-    background-color: #171C28;
+    background-color: var(--color-bg);
   }
 a{
   color: var(--color-light);
@@ -24,6 +27,7 @@ a{
   display: flex;
   justify-content: center;
   margin-top: 30px;
+  padding: var(--section-spacing) 0;
   border-radius: var(--border-main);
   /* height: 110vh; */
   -webkit-border-radius: var(--border-main);

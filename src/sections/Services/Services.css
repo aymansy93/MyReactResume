@@ -3,11 +3,14 @@
     display: flex;
     flex-direction: row;
     position: relative;
-    /* margin: auto; */
-    /* bottom: 15rem; */
-    margin-left:10rem;
-    margin-right: 10rem;
-    
+    box-sizing: border-box;
+    width: 100%;
+    padding-top: var(--section-spacing);
+    padding-bottom: var(--section-spacing);
+    padding-left: 10rem;
+    padding-right: 10rem;
+    background-color: var(--color-bg-tint);
+
 }
 
 
@@ -19,8 +22,8 @@
         align-items: center;
         /* right: 2rem; */
         align-items: center;
-        margin-left:0;
-        margin-right: 0;
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
         flex-wrap: wrap;
         justify-content: space-between;
         width: 100%;
